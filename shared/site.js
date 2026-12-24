@@ -3,7 +3,7 @@
   'use strict';
   const origin = 'https://worldopenfencing.github.io';
   const support = 'https://www.buymeacoffee.com/openfencing';
-  const contact = 'mailto:open-fencing@dotmail.com';
+  const contact = 'mailto:worldopenfencing@gmail.com';
   const labels = {
     en: ['Main website','Tournament Manager','Fencing Rules','Fencing Tools','Quick Pool','Data & privacy','Contact','Support the project'],
     ja: ['総合ホームページ','大会運営','ルール・審判ガイド','フェンシングツール','クイックプール','データとプライバシー','問い合わせ','開発を応援'],
